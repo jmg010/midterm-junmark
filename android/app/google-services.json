@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "796908296887",
+    "project_id": "midterm-junmark-project",
+    "storage_bucket": "midterm-junmark-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:796908296887:android:c16746780c2d7a531a0b32",
+        "android_client_info": {
+          "package_name": "com.example.midter_junmark_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQFf1R9xwg0vSPwTaE9wfx16W6X_05yZw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
